@@ -4,130 +4,72 @@
 clurtch
 ├── app  #Contains all client-side code.
 │   ├── css
-│   │   ├── app.scss
-│   │   └── ionic.scss
-│   ├── files.js
-│   ├── index.jade
-│   ├── js
-│   │   ├── App.coffee
-│   │   ├── config
-│   │   │   ├── appCtrl.coffee
-│   │   │   ├── app_run.coffee
-│   │   │   ├── bootstrap.coffee
-│   │   │   └── common
-│   │   │       ├── factories
-│   │   │       │   ├── form_factory.coffee
-│   │   │       │   ├── observer_factory.coffee
-│   │   │       │   └── promise_factory.coffee
-│   │   │       ├── features
-│   │   │       │   └── pets
-│   │   │       │       ├── pet_detail_ctrl.coffee
-│   │   │       │       ├── pet_index_ctrl.coffee
-│   │   │       │       └── pet_service.coffee
-│   │   │       └── services
-│   │   │           └── auth.coffee
-│   │   ├── directives
-│   │   │   ├── clurtch.directives.coffee
-│   │   │   ├── ngRater
-│   │   │   │   └── ngRater.coffee
-│   │   │   └── ngSelect
-│   │   │       └── ngSelect.coffee
-│   │   ├── factories
-│   │   │   ├── app.factories.coffee
-│   │   │   ├── business
-│   │   │   │   └── Business.coffee
-│   │   │   ├── item
-│   │   │   │   └── Item.coffee
-│   │   │   ├── photo
-│   │   │   │   └── Photo.coffee
-│   │   │   ├── review
-│   │   │   │   └── Review.coffee
-│   │   │   └── user
-│   │   │       └── User.coffee
-│   │   └── modules
-│   │       ├── app.modules.coffee
-│   │       ├── auth
-│   │       │   ├── Auth.coffee
-│   │       │   ├── controllers
-│   │       │   │   ├── AuthCtrl.coffee
-│   │       │   │   └── LoginCtrl.coffee
-│   │       │   ├── directives
-│   │       │   │   └── AuthDirective.coffee
-│   │       │   ├── services
-│   │       │   │   ├── AuthService.coffee
-│   │       │   │   └── LoginService.coffee
-│   │       │   └── views
-│   │       │       ├── login.html
-│   │       │       └── signup.html
-│   │       ├── geo
-│   │       │   ├── Geo.coffee
-│   │       │   └── GeoFactory.coffee
-│   │       ├── states
-│   │       │   ├── app.states.coffee
-│   │       │   ├── item
-│   │       │   │   ├── Item.coffee
-│   │       │   │   ├── ItemCtrl.coffee
-│   │       │   │   └── item.jade
-│   │       │   ├── map
-│   │       │   │   ├── Map.coffee
-│   │       │   │   ├── controllers
-│   │       │   │   │   ├── FindMapCtrl.coffee
-│   │       │   │   │   ├── MapCtrl.coffee
-│   │       │   │   │   └── MenusMapCtrl.coffee
-│   │       │   │   └── views
-│   │       │   │       ├── findMap.jade
-│   │       │   │       ├── map.jade
-│   │       │   │       └── menusMap.jade
-│   │       │   └── menu
-│   │       │       ├── Menu.coffee
-│   │       │       ├── MenuCtrl.coffee
-│   │       │       ├── menu.jade
-│   │       │       └── modals
-│   │       │           └── createItemModal.jade
-│   │       └── tabs
-│   │           ├── Tabs.coffee
-│   │           ├── TabsCtrl.coffee
-│   │           ├── items
-│   │           │   ├── ItemsTab.coffee
-│   │           │   ├── controllers
-│   │           │   │   └── ItemsCTrl.coffee
-│   │           │   ├── modals
-│   │           │   │   └── filterModal.jade
-│   │           │   └── views
-│   │           │       └── Items.jade
-│   │           ├── me
-│   │           │   ├── MeTab.coffee
-│   │           │   └── views
-│   │           │       └── me.jade
-│   │           ├── menus
-│   │           │   ├── MenusTab.coffee
-│   │           │   ├── controllers
-│   │           │   │   └── MenusCtrl.coffee
-│   │           │   ├── modals
-│   │           │   │   └── filterModal.jade
-│   │           │   ├── services
-│   │           │   │   └── MenusServices.coffee
-│   │           │   └── views
-│   │           │       └── menus.jade
-│   │           ├── review
-│   │           │   ├── ReviewTab.coffee
-│   │           │   ├── controllers
-│   │           │   │   └── ReviewCtrl.coffee
-│   │           │   └── views
-│   │           │       ├── chooseItem.jade
-│   │           │       ├── comment.jade
-│   │           │       ├── create-item.jade
-│   │           │       ├── create.jade
-│   │           │       └── review.jade
-│   │           ├── settings
-│   │           │   ├── SettingsTab.coffee
-│   │           │   ├── controllers
-│   │           │   │   └── SettingsCtrl.coffee
-│   │           │   └── views
-│   │           │       ├── account.jade
-│   │           │       └── settings.jade
-│   │           └── tabs.jade
-│   └── map.jpg
+│   │   ├── app.scss  #Custom app CSS.
+│   │   └── ionic.scss  #Ionic bootstrap CSS.
+│   ├── index.jade  #App index page.
+│   └── js
+│       ├── App.coffee  #Initialize angular's app.
+│       ├── config
+│       │   ├── appCtrl.coffee  #Contains the $scope of the whole app.
+│       │   ├── app_run.coffee  #Configure app.
+│       │   └── common
+│       │       ├── factories  #Contains form and promise helper factories.
+│       │       └── services  #Contains auth helper service.
+│       ├── directives
+│       │   ├── ngPlaces  #Map view directive.
+│       │   ├── ngRater  #Rating view directive.
+│       │   └── ngSelect  #Selector directive.
+│       ├── factories  #Factories that primarily deal with RESTful calls to the server.
+│       │   ├── business
+│       │   ├── item
+│       │   ├── photo
+│       │   ├── review
+│       │   └── user
+│       └── modules
+│           ├── auth  #Client OAuth module.
+│           │   ├── Auth.coffee
+│           │   ├── controllers
+│           │   ├── directives
+│           │   ├── services
+│           │   └── views
+│           ├── geo  #Geo Location module.
+│           ├── states  #App controller and views.
+│           │   ├── app.states.coffee  #States module
+│           │   ├── item  #Item controller and views
+│           │   │   ├── controllers
+│           │   │   └── views
+│           │   ├── map  #Map controller and views
+│           │   │   ├── controllers
+│           │   │   └── views
+│           │   └── menu  #Menu controller and views
+│           │       ├── controllers
+│           │       └── views
+│           └── tabs  #Contains controller and view for each navigation tab.
+│               ├── Tabs.coffee  #Tabs module.
+│               ├── TabsCtrl.coffee  #Tabs controller.
+│               ├── items
+│               │   ├── ItemsTab.coffee  #Items routing.
+│               │   ├── controllers
+│               │   ├── modals
+│               │   └── views
+│               ├── me
+│               │   ├── MeTab.coffee
+│               │   └── views
+│               ├── menus
+│               │   ├── MenusTab.coffee
+│               │   ├── controllers
+│               │   ├── modals
+│               │   ├── services
+│               │   └── views
+│               ├── review
+│               │   ├── ReviewTab.coffee
+│               │   ├── controllers
+│               │   └── views
+│               ├── settings
+│               │   ├── SettingsTab.coffee
+│               │   ├── controllers
+│               │   └── views
+│               └── tabs.jade  #Tabs view.
 ├── assets  #Client dependency files, images, and other static assets.
 ├── bower.json  #List of client dependencies to install before running.
 ├── gulpfile.coffee  #Task runner
