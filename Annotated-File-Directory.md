@@ -153,7 +153,7 @@ clurtch
 ├── plugins  #Cordova plugins.
 ├── run  #Compiles server_coffee files in javascript. Ignore this folder.
 ├── server_coffee  #Contains all server-side code.
-│   ├── app.coffee
+│   ├── app.coffee  # Basic node server.
 │   ├── components
 │   │   └── errors
 │   │       └── index.coffee
@@ -181,7 +181,7 @@ clurtch
 │   │   ├── Item.model.coffee
 │   │   ├── Menu.model.coffee
 │   │   └── Review.model.coffee
-│   ├── routes.coffee
+│   ├── routes.coffee  # Server routes
 │   └── views
 │       └── 404.html
 ├── test  #Test suite
