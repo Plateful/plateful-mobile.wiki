@@ -1,12 +1,12 @@
 Welcome to the clurtch wiki!
 
 ###Source Code Information
-* Annotated File Directory
+* [Annotated File Directory](https://github.com/Clurtchio/clurtch/wiki/Annotated-File-Directory)
 * Server API
 
 ###Dev Ops
-* Gulp
-* App Dependencies
+* [Gulp](https://github.com/Clurtchio/clurtch/wiki/Gulp)
+* [App Dependencies](https://github.com/Clurtchio/clurtch/wiki/App-Dependencies)
 * Git Workflow
 * Contribution Guide
 * Style Guide
