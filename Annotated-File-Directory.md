@@ -134,56 +134,32 @@ clurtch
 ├── hooks  #Tasks to run when compiling platform.
 ├── import  #Compiles import_server files in javascript. Ignore this folder.
 ├── import_server  #Contains all code for running complex database logic. Interacts with neo4j, postgreSQL and import server.
-│   ├── app.coffee
-│   ├── config
+│   ├── app.coffee #Basic node import server.
+│   ├── config  #Import server configuration.
 │   │   ├── api
-│   │   │   ├── factual.coffee
-│   │   │   ├── locu.coffee
-│   │   │   └── yelp.coffee
 │   │   ├── db
-│   │   │   └── neo4j.coffee
 │   │   ├── environment
-│   │   │   └── index.coffee
 │   │   └── express.coffee
-│   ├── controller.coffee
-│   └── routes.coffee
+│   ├── controller.coffee  #API endpoints for each import server route.
+│   └── routes.coffee  #Import server routes.
 ├── node_modules  #Server dependency files
 ├── package.json  #List of server dependencies to install before running.
 ├── platforms  #Different mobile device types to compile everytime gulp build is run via emulate. Ignore this folder.
 ├── plugins  #Cordova plugins.
 ├── run  #Compiles server_coffee files in javascript. Ignore this folder.
 ├── server_coffee  #Contains all server-side code.
-│   ├── app.coffee  # Basic node server.
-│   ├── components
-│   │   └── errors
-│   │       └── index.coffee
+│   ├── app.coffee  #Basic node server.
+│   ├── components  #Currently handles error responses.
 │   ├── config
-│   │   ├── api
-│   │   │   ├── factual.coffee
-│   │   │   ├── locu.coffee
-│   │   │   └── yelp.coffee
-│   │   ├── environment
-│   │   │   ├── development.coffee
-│   │   │   ├── index.coffee
-│   │   │   ├── production.coffee
-│   │   │   └── test.coffee
-│   │   ├── express.coffee
-│   │   ├── local.env.coffee
-│   │   ├── neo4j.coffee
-│   │   ├── seed.coffee
-│   │   └── socketio.coffee
-│   ├── controllers
-│   │   ├── item.controller.coffee
-│   │   ├── menu.controller.coffee
-│   │   ├── review.controller.coffee
-│   │   └── storeData.coffee
-│   ├── models
-│   │   ├── Item.model.coffee
-│   │   ├── Menu.model.coffee
-│   │   └── Review.model.coffee
-│   ├── routes.coffee  # Server routes
-│   └── views
-│       └── 404.html
-├── test  #Test suite
+│   │   ├── api  #External API keys and configurations.
+│   │   ├── environment  #Environment configuration.
+│   │   ├── express.coffee  #Express configuration.
+│   │   ├── local.env.coffee  #Local environment configuration.
+│   │   └── neo4j.coffee  #Neo4j connection.
+│   ├── controllers  #API endpoint for each database table.
+│   ├── models  #Creates class with helper methods for each database table.
+│   ├── routes.coffee  #Server routes.
+│   └── views  #Server views. Currently only contains 404 error page.
+├── test  #Test suite.
 └── www  #Compiles app files in javascript. Ignore this folder.
 ```
