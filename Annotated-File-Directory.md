@@ -20,56 +20,59 @@ clurtch
 │       │   ├── ngRater  #Rating view directive.
 │       │   └── ngSelect  #Selector directive.
 │       ├── factories  #Factories that primarily deal with RESTful calls to the server.
-│       │   ├── business
 │       │   ├── item
+│       │   ├── menu
 │       │   ├── photo
 │       │   ├── review
 │       │   └── user
 │       └── modules
-│           ├── auth  #Client OAuth module.
-│           │   ├── Auth.coffee
-│           │   ├── controllers
-│           │   ├── directives
-│           │   ├── services
-│           │   └── views
-│           ├── geo  #Geo Location module.
-│           ├── states  #App controller and views.
-│           │   ├── app.states.coffee  #States module
-│           │   ├── item  #Item controller and views
-│           │   │   ├── controllers
-│           │   │   └── views
-│           │   ├── map  #Map controller and views
-│           │   │   ├── controllers
-│           │   │   └── views
-│           │   └── menu  #Menu controller and views
-│           │       ├── controllers
-│           │       └── views
-│           └── tabs  #Contains controller and view for each navigation tab.
-│               ├── Tabs.coffee  #Tabs module.
-│               ├── TabsCtrl.coffee  #Tabs controller.
-│               ├── items
-│               │   ├── ItemsTab.coffee  #Items routing.
-│               │   ├── controllers
-│               │   ├── modals
-│               │   └── views
-│               ├── me
-│               │   ├── MeTab.coffee
-│               │   └── views
-│               ├── menus
-│               │   ├── MenusTab.coffee
-│               │   ├── controllers
-│               │   ├── modals
-│               │   ├── services
-│               │   └── views
-│               ├── review
-│               │   ├── ReviewTab.coffee
-│               │   ├── controllers
-│               │   └── views
-│               ├── settings
-│               │   ├── SettingsTab.coffee
-│               │   ├── controllers
-│               │   └── views
-│               └── tabs.jade  #Tabs view.
+│       |   ├── auth  #Client OAuth module.
+│       |   │   ├── controllers
+│       |   │   ├── directives
+│       |   │   ├── services
+│       |   │   └── views
+│       |   ├── geo  #Geo Location module.
+│       |   ├── states  #App controller and views.
+│       |   │   ├── app.states.coffee  #States module
+│       |   │   ├── item  #Item controller and views
+│       |   │   │   ├── controllers
+│       |   │   │   └── views
+│       |   │   ├── map  #Map controller and views
+│       |   │   │   ├── controllers
+│       |   │   │   └── views
+│       |   │   └── menu  #Menu controller and views
+│       |   │       ├── controllers
+│       |   │       └── views
+│       |   └── tabs  #Contains controller and view for each navigation tab.
+│       |       ├── Tabs.coffee  #Tabs module.
+│       |       ├── TabsCtrl.coffee  #Tabs controller.
+│       |       ├── items
+│       |       │   ├── ItemsTab.coffee  #Items routing.
+│       |       │   ├── controllers
+│       |       │   ├── modals
+│       |       │   └── views
+│       |       ├── me
+│       |       │   ├── MeTab.coffee
+│       |       │   └── views
+│       |       ├── menus
+│       |       │   ├── MenusTab.coffee
+│       |       │   ├── controllers
+│       |       │   ├── modals
+│       |       │   ├── services
+│       |       │   └── views
+│       |       ├── review
+│       |       │   ├── ReviewTab.coffee
+│       |       │   ├── controllers
+│       |       │   └── views
+│       |       ├── settings
+│       |       │   ├── SettingsTab.coffee
+│       |       │   ├── controllers
+│       |       │   └── views
+│       |       └── tabs.jade  #Tabs view.
+│       └── services #Helper functions.
+│           ├── findDistance.coffee
+│           ├── imagesService.coffee
+│           └── makeStars.coffee  #Tabs view.
 ├── assets  #Client dependency files, images, and other static assets.
 ├── bower.json  #List of client dependencies to install before running.
 ├── gulpfile.coffee  #Task runner
@@ -99,7 +102,13 @@ clurtch
 │   │   ├── local.env.coffee  #Local environment configuration.
 │   │   └── neo4j.coffee  #Neo4j connection.
 │   ├── controllers  #API endpoint for each database table.
+│   │   ├── item.controller.coffee
+│   │   ├── menu.controller.coffee
+│   │   └── review.controller.coffee
 │   ├── models  #Creates class with helper methods for each database table.
+│   │   ├── Item.model.coffee
+│   │   ├── Menu.model.coffee
+│   │   └── Review.model.coffee
 │   ├── routes.coffee  #Server routes.
 │   └── views  #Server views. Currently only contains 404 error page.
 ├── test  #Test suite.
