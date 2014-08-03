@@ -5,11 +5,12 @@
 3. Create an upstream remote to clurtch.io: `git remote add upstream https://github.com/clurtchio/clurtch.git`
 4. Create a local branch for the current feature: `git checkout -b <feat>`
 5. Make commits to your local master branch: `git commit`
-5. Pull from upstream master using rebase and resolve conflicts before pushing to your fork origin: `git pull --rebase upstream <feat OR master>`
-6. Push to your fork's feature branch: `git push origin <feat>`
-7. Create Pull request to clurch.io <feat> branch.
-8. Project admins will review pull requests and merge or leave comments for resubmitting.
-9. Once a feature or sprint is done issue a pull request to master to merge the branch.
+6. Clear browser cache then re-run gulp to see if the app still works
+7. Pull from upstream master using rebase and resolve conflicts before pushing to your fork origin: `git pull --rebase upstream <feat OR master>`
+8. Push to your fork's feature branch: `git push origin <feat>`
+9. Create Pull request to clurch.io <feat> branch.
+10. Project admins will review pull requests and merge or leave comments for resubmitting.
+11. Once a feature or sprint is done issue a pull request to master to merge the branch.
 
 ## Details 
 
@@ -38,9 +39,9 @@ git remote add upstream https://github.com/clurtchio/clurtch.git
 ### Rebase upstream changes into your branch
 
 Once you are done making changes, you can begin the process of getting
-your code merged into the main repo. Step 1 is to rebase upstream
-changes to the master branch into yours by running this command
-from your branch:
+your code merged into the main repo. First, clear your browser cache to see if
+the app is still working. Then, rebase upstream changes to the master branch into 
+yours by running this command from your branch:
 
 ```
 git pull --rebase upstream master
