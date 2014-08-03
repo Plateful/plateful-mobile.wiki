@@ -9,9 +9,11 @@
 `git checkout -b <feat>`
 5. Make commits to your local master branch:<br>
 `git commit`
-6. Pull from upstream master using rebase and resolve conflicts: `git pull --rebase upstream <feat OR master>`
+6. Pull from upstream master using rebase and resolve conflicts:<br>
+`git pull --rebase upstream <feat OR master>`
 7. Use chrome incognito mode to verify app still works.
-8. Push to your fork's feature branch: `git push origin <feat>`
+8. Push to your fork's feature branch:<br>
+`git push origin <feat>`
 9. Create Pull request to the clurtch.io dev branch. DO NOT create pull request's to clurtch.io master branch.
 10. Project admins will review pull requests and merge or leave comments for resubmitting.
 11. Once a feature or sprint is done and all testing is complete, issue a pull request from dev to master. Master is the production branch and should always be kept in a working state.
