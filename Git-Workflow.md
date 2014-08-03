@@ -49,11 +49,11 @@ git remote add upstream https://github.com/clurtchio/clurtch.git
 
 Once you are done making changes, you can begin the process of getting
 your code merged into the main repo. First, use incognito mode to see if
-the app is still working. Then, rebase upstream changes to the master branch into 
+the app is still working. Then, rebase upstream changes to the dev branch into 
 yours by running this command from your branch:
 
 ```
-git pull --rebase upstream master
+git pull --rebase upstream dev
 ```
 
 This will start the rebase process. You must commit all of your changes
@@ -78,16 +78,20 @@ you get here again and nothing is broken and all the tests pass.
 
 ### Make a pull request
 
-Make a clear pull request from your fork and branch to the upstream master
+Make a clear pull request from your fork and branch to the upstream dev
 branch, detailing exactly what changes you made and what feature this
 should add. The clearer your pull request is the faster you can get
 your changes incorporated into this repo.
 
 At least one other person MUST give your changes a code review, and once
-they are satisfied they will merge your changes into upstream. Alternatively,
+they are satisfied they will merge your changes into upstream dev. Alternatively,
 they may have some requested changes. You should make more commits to your
 branch to fix these, then follow this process again from rebasing onwards.
 
 Once you get back here, make a comment requesting further review and
 someone will look at your code again. If they like it, it will get merged,
 else, just repeat again.
+
+Master is our production branch. It should always have a working copy of the code on it. Only push to this branch after thoroughly testing the dev branch for bugs.
+
+Dev is our development branch. All pull requests should be sent to dev (never to master). When dev has been tested and is in a production-ready state, issue a pull request from dev to master. Once the pull request is merged, master is up to date and deployed with the latest working version of our code.
