@@ -1,16 +1,23 @@
 ## General Workflow
 
-1. Fork the repo.
-2. Clone the forked repo to local computer: `git clone https://github.com/<user_name>/clurtch.git`
-3. Create an upstream remote to clurtch.io: `git remote add upstream https://github.com/clurtchio/clurtch.git`
-4. Create a local branch for the current feature: `git checkout -b <feat>`
-5. Make commits to your local master branch: `git commit`
-6. Use incognito mode to see if the app still works
-7. Pull from upstream master using rebase and resolve conflicts before pushing to your fork origin: `git pull --rebase upstream <feat OR master>`
+1. Fork the clurtch organization repo.
+2. Clone the forked repo to local computer:<br>
+`git clone https://github.com/<user_name>/clurtch.git`
+3. Create an upstream remote to clurtch.io:<br>
+`git remote add upstream https://github.com/clurtchio/clurtch.git`
+4. Create a local branch for the current feature:<br>
+`git checkout -b <feat>`
+5. Make commits to your local master branch:<br>
+`git commit`
+6. Pull from upstream master using rebase and resolve conflicts: `git pull --rebase upstream <feat OR master>`
+7. Use chrome incognito mode to verify app still works.
 8. Push to your fork's feature branch: `git push origin <feat>`
-9. Create Pull request to clurch.io <feat> branch.
+9. Create Pull request to the clurtch.io dev branch. DO NOT create pull request's to clurtch.io master branch.
 10. Project admins will review pull requests and merge or leave comments for resubmitting.
-11. Once a feature or sprint is done issue a pull request to master to merge the branch.
+11. Once a feature or sprint is done and all testing is complete, issue a pull request from dev to master. Master is the production branch and should always be kept in a working state.
+
+## Diagram
+![git workflow](http://www.davidgw.com/content/images/2014/Aug/GIt-Workflow-Diagram--5-.png)
 
 ## Details 
 
