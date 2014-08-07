@@ -1,7 +1,11 @@
-To install app dependencies run `npm install`.
-To install client dependencies, first install the bower command line utility:
-`sudo npm install -g bower`
- and `bower install` (note: running `gulp` will also run `bower install`).
+1. Install app dependencies: `npm install`.
+2. Install client dependencies. First install the bower command line utility:
+`sudo npm install -g bower`<br>
+Then run: `bower install`
+3. Start the server and build the app. First install the gulp command line utility:
+`sudo npm install -g gulp`<br>
+Then run: `gulp`<br>
+(note: running `gulp` will also run `bower install`, but you will need to have both command line utilities in place before running `gulp`).
 
 When adding new dependencies make sure to save them to the dependency list. For example: `bower install --save jquery`.
 
