@@ -6,6 +6,17 @@ Then run: `bower install`
 `sudo npm install -g gulp`<br>
 Then run: `gulp`<br>
 (note: running `gulp` will also run `bower install`, but you will need to have both command line utilities in place before running `gulp`).
+1. Install cordova plug-ins. First install the gulp command line utility: 
+`sudo npm install -g cordova`<br>
+Then run each command below:
+```
+cordova plugin add org.apache.cordova.camera
+cordova plugin add org.apache.cordova.device
+cordova plugin add org.apache.cordova.file
+cordova plugin add org.apache.cordova.file-transfer
+cordova plugin add org.apache.cordova.geolocation
+cordova plugin add org.transistorsoft.cordova.background-geolocation
+```
 
 When adding new dependencies make sure to save them to the dependency list. For example: `bower install --save jquery`.
 
