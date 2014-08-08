@@ -15,20 +15,22 @@ This guide will walk you through setting up your server on an Azure virtual mach
 1. Intall node: `brew install node`
 1. Clone your project repo: `git clone https://github.com/Clurtchio/clurtch.git`
 1. Navigate to your project directory and run the following commands to install your dependencies:
-```
-npm install
-npm install -g bower    // Install bower command line utility
-npm install -g gulp     // Install gulp command line utility
-npm install -g cordova  // Install cordova command line utility
-cordova plugin add org.apache.cordova.camera  //Installs cordova plugins
-cordova plugin add org.apache.cordova.device
-cordova plugin add org.apache.cordova.file
-cordova plugin add org.apache.cordova.file-transfer
-cordova plugin add org.apache.cordova.geolocation
-cordova plugin add org.transistorsoft.cordova.background-geolocation
-gulp  // Builds app, runs server and static server.
-```
-1. Once this process is complete your app should be up and running. The last thing we need to do is install forever, so we can continuously run our server:
+
+    ```
+    npm install
+    npm install -g bower    // Install bower command line utility
+    npm install -g gulp     // Install gulp command line utility
+    npm install -g cordova  // Install cordova command line utility
+    cordova plugin add org.apache.cordova.camera  //Installs cordova plugins
+    cordova plugin add org.apache.cordova.device
+    cordova plugin add org.apache.cordova.file
+    cordova plugin add org.apache.cordova.file-transfer
+    cordova plugin add org.apache.cordova.geolocation
+    cordova plugin add org.transistorsoft.cordova.background-geolocation
+    gulp  // Builds app, runs server and static server.
+    ```
+Once this process is complete your app should be up and running. 
+1. Next you need to install forever, so we can continuously run our server:
 
     ```
     npm install forever
@@ -37,18 +39,24 @@ gulp  // Builds app, runs server and static server.
 To view a list of forever tasks running: `forever list`
 To stop a task (use the index number of the task to stop): `forever stop 0`
 1. Your VM is configured. Go ahead and log out. The last thing you'll need to configure is your ports, so you can access your server and app:
-```
-azure vm endpoint create-multiple <vm_name> 9000:9000   // Set-up server port
-azure vm endpoint create-multiple <vm_name> 4400:4400   // Set-up client port
-```
+
+    ```
+    azure vm endpoint create-multiple <vm_name> 9000:9000   // Set-up server port
+    azure vm endpoint create-multiple <vm_name> 4400:4400   // Set-up client port
+    ```
 
 ###Deploying Changes
 1. Once the project master is production-grade and ready for deployment, login to your VM.
 1. From your project directory pull down the changes: `git pull origin master`
 1. Run the following commands to install new dependencies and build your app:
-```
-npm install
-gulp
-```
-1. Restart your forever server:
-`forever stop 0` `forever start server.js`
+
+    ```
+    npm install
+    gulp
+    ```
+1. Finally restart your forever server:
+
+    ```
+    forever stop 0
+    forever start server.js
+    ```
