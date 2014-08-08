@@ -19,9 +19,9 @@ IMPORTANT: You will need to remember these items.
 
     ```
     npm install
-    npm install -g bower    // Install bower command line utility
-    npm install -g gulp     // Install gulp command line utility
-    npm install -g cordova  // Install cordova command line utility
+    sudo npm install -g bower    // Install bower command line utility
+    sudo npm install -g gulp     // Install gulp command line utility
+    sudo npm install -g cordova  // Install cordova command line utility
     cordova plugin add org.apache.cordova.camera  //Installs cordova plugins
     cordova plugin add org.apache.cordova.device
     cordova plugin add org.apache.cordova.file
@@ -34,7 +34,7 @@ Once this process is complete your app should be up and running.
 1. Next you need to install forever, so you can continuously run your server:
 
     ```
-    npm install forever
+    sudo npm install forever
     forever start server/app.js
     ```
 To view a list of forever tasks running: `forever list`<br>
