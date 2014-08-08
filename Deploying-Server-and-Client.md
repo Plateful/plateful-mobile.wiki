@@ -29,6 +29,7 @@ cordova plugin add org.transistorsoft.cordova.background-geolocation
 gulp  // Builds app, runs server and static server.
 ```
 1. Once this process is complete your app should be up and running. The last thing we need to do is install forever, so we can continuously run our server:
+
     ```
     npm install forever
     forever start server/app.js
