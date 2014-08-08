@@ -7,6 +7,7 @@ Welcome to the clurtch wiki!
 ###Dev Ops
 * [Git Workflow](https://github.com/Clurtchio/clurtch/wiki/Git-Workflow)
 * [Git Workflow Diagram](https://github.com/Clurtchio/clurtch/wiki/Git-Workflow-Diagram)
+* [Deployment](https://github.com/Clurtchio/clurtch/wiki/Deploying-Server-and-Client)
 * [Gulp](https://github.com/Clurtchio/clurtch/wiki/Gulp)
 * [App Dependencies](https://github.com/Clurtchio/clurtch/wiki/App-Dependencies)
 * [Setting up Neo4j](https://github.com/Clurtchio/clurtch/wiki/Setting-up-Neo4j)
