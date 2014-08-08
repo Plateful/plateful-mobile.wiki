@@ -4,14 +4,15 @@ This guide will walk you through setting up your server on an Azure virtual mach
 1. Login to the Azure management portal.
 1. Select VMs / New / From Gallery
 1. Select a Ubuntu server image (Ubuntu Server 14.04 LTS)
-1. Specify a `vm_name` and `username` and check the box to specify a `password` (IMPORTANT: you will need to remember these items). You should also uncheck the SSH Key box.
+1. Specify a `vm_name` and `username` and check the box to specify a `password`. You can uncheck the SSH Key box.
+IMPORTANT: You will need to remember these items.
 1. Your virtual machine will be created, this can take a few minutes to complete.
 
 ##Configuring Your Virtual Machine
 1. Once your VM has been created login to it form the command line (these are the items you specified above):
 `ssh <username>@<vm_name>.cloudapp.net`
 1. You'll be prompted for the password you created above. Enter it and you'll have access to your VM.
-1. Follow [this guide](https://github.com/Homebrew/linuxbrew) to install homebrew on your VM. This package will also install some utilities like git on your VM. IMPORTANT: Make sure to navigate to the `.bashrc` and enter the specified lines (brew will not be a recognized command until you do this). You will need to reboot the VM once you've completed these steps (`sudo reboot`).
+1. Follow [this guide](https://github.com/Homebrew/linuxbrew) to install homebrew on your VM. This package will also install some utilities like git on your VM. IMPORTANT: Make sure to navigate to the `.bashrc` and enter the specified lines (brew will not be a recognized command until you do this). You will need to reboot the VM once you've completed these steps: `sudo reboot`.
 1. Intall node: `brew install node`
 1. Clone your project repo: `git clone https://github.com/Clurtchio/clurtch.git`
 1. Navigate to your project directory and run the following commands to install your dependencies:
