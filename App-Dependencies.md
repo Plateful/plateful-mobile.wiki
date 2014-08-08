@@ -1,3 +1,4 @@
+These are instructions for installing dependencies after forking the project repo. Please see this guide for instructions on deploying.
 1. Install app dependencies: `npm install`.
 2. Install client dependencies. First install the bower command line utility:
 `sudo npm install -g bower`<br>
