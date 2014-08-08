@@ -11,6 +11,7 @@ Welcome to the clurtch wiki!
 * [Gulp](https://github.com/Clurtchio/clurtch/wiki/Gulp)
 * [App Dependencies](https://github.com/Clurtchio/clurtch/wiki/App-Dependencies)
 * [Setting up Neo4j](https://github.com/Clurtchio/clurtch/wiki/Setting-up-Neo4j)
+* [Testing](https://github.com/Clurtchio/clurtch/wiki/Testing)
 
 ###Style Guide
 * [AngularJS CoffeeScript Style Guide](https://github.com/Clurtchio/clurtch/wiki/AngularJS-CoffeeScript-Style-Guide)
