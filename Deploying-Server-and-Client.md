@@ -59,5 +59,5 @@ To stop a task (use the index number of the task to stop): `forever stop 0`
 
     ```
     forever stop 0
-    forever start server.js
+    forever start server/app.js
     ```
