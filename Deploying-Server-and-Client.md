@@ -4,7 +4,7 @@ This guide will walk you through setting up your server on an Azure virtual mach
 1. Login to the Azure management portal.
 1. Select VMs / New / From Gallery
 1. Select a Ubuntu server image (Ubuntu Server 14.04 LTS)
-1. Specify a `vm_name` and `username` and check the box to specify a `password`. You can uncheck the SSH Key box.
+1. Specify a `vm_name` and `username` and check the box to specify a `password`. You can uncheck the SSH Key box.<br>
 IMPORTANT: You will need to remember these items.
 1. Your virtual machine will be created, this can take a few minutes to complete.
 
