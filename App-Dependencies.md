@@ -19,6 +19,7 @@ Then run each command below:
     cordova plugin add org.apache.cordova.file-transfer
     cordova plugin add org.apache.cordova.geolocation
     cordova plugin add org.transistorsoft.cordova.background-geolocation
+    cordova plugin add https://github.com/driftyco/ionic-plugins-keyboard.git
     ```
 
 When adding new dependencies make sure to save them to the dependency list. For example: `bower install --save jquery`.
