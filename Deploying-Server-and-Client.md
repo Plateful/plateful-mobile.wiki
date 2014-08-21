@@ -31,11 +31,12 @@ IMPORTANT: You will need to remember these items.
     gulp  // Builds app, runs bower install, server and static server.
     ```
 Once this process is complete your app should be up and running. 
-1. Next you need to install forever, so you can continuously run your server:
+1. Next you need to install forever, so you can continuously run your server and client:
 
     ```
     sudo npm install forever
     forever start server/app.js
+    forever start server/staticServer.js
     ```
 To view a list of forever tasks running: `forever list`<br>
 To stop a task (use the index number of the task to stop): `forever stop 0`
@@ -52,12 +53,13 @@ To stop a task (use the index number of the task to stop): `forever stop 0`
 1. Run the following commands to install new dependencies and build your app:
 
     ```
+    forever stopall
     npm install
     gulp
     ```
 1. Finally restart your forever server:
 
     ```
-    forever stop 0
     forever start server/app.js
+    forever start server/staticServer.js
     ```
