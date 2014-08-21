@@ -49,11 +49,11 @@ To stop a task (use the index number of the task to stop): `forever stop 0`
 
 ##Deploying Updates
 1. Once the project master is production-grade and ready for deployment, login to your VM.
-1. From your project directory pull down the changes: `git pull origin master`
+1. From your project directory pull down the changes: `git pull --rebase origin master`
+1. Stop your forever processes: `forever stopall`
 1. Run the following commands to install new dependencies and build your app:
 
     ```
-    forever stopall
     npm install
     gulp
     ```
