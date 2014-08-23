@@ -1,4 +1,4 @@
-Welcome to the clurtch wiki!
+Welcome to the Plateful wiki!
 
 ###Source Code Information
 * [Annotated File Directory](https://github.com/Clurtchio/clurtch/wiki/Annotated-File-Directory)
