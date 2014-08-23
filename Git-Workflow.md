@@ -1,10 +1,10 @@
 ## General Workflow
 
-1. Fork the clurtch organization repo.
+1. Fork the plateful organization repo.
 2. Clone the forked repo to local computer:<br>
-`git clone https://github.com/<user_name>/clurtch.git`
-3. Create an upstream remote to clurtch.io:<br>
-`git remote add upstream https://github.com/clurtchio/clurtch.git`
+`git clone https://github.com/<user_name>/plateful-mobile.git`
+3. Create an upstream remote to Plateful:<br>
+`git remote add upstream https://github.com/Plateful/plateful-mobile.git`
 4. Create a local branch for the current feature:<br>
 `git checkout -b <feat>`
 5. Make commits to your local master branch:<br>
@@ -14,7 +14,7 @@
 7. Use chrome incognito mode to verify app still works.
 8. Push to your fork's feature branch:<br>
 `git push origin <feat>`
-9. Create Pull request to the clurtch.io dev branch. DO NOT create pull request's to clurtch.io master branch.
+9. Create Pull request to the Plateful dev branch. DO NOT create pull request's to Plateful master branch.
 10. Project admins will review pull requests and merge or leave comments for resubmitting.
 11. Once a feature or sprint is done and all testing is complete, issue a pull request from dev to master. Master is the production branch and should always be kept in a working state.
 
@@ -27,13 +27,13 @@
 
 Use github’s interface to make a fork of the project repo. Clone your forked repo to your local computer:
 ```
-git clone https://github.com/<USER_NAME>/clurtch.git
+git clone https://github.com/<USER_NAME>/plateful-mobile.git
 ```
 
 Once complete navigate into the cloned folder and add the project repo as an upstream remote:
 ```
-cd clurtch
-git remote add upstream https://github.com/clurtchio/clurtch.git
+cd plateful-mobile
+git remote add upstream https://github.com/Plateful/plateful-mobile.git
 ```
 
 ### Commit Message Guidelines
