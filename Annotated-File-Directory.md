@@ -1,7 +1,7 @@
 ##Annotated File Directory
 ###High level architecture of important folders and files
 ```
-clurtch
+plateful
 ├── app  #Contains all client-side code.
 │   ├── css
 │   │   ├── app.scss  #Custom app CSS.
