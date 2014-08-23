@@ -14,7 +14,7 @@ IMPORTANT: You will need to remember these items.
 1. You'll be prompted for the password you created above. Enter it and you'll have access to your VM.
 1. Follow [this guide](https://github.com/Homebrew/linuxbrew) to install homebrew on your VM. This package will also install some utilities like git on your VM. IMPORTANT: Make sure to navigate to the `.bashrc` and enter the specified lines (brew will not be a recognized command until you do this). You will need to reboot the VM once you've completed these steps: `sudo reboot`.
 1. Intall node: `brew install node`
-1. Clone your project repo: `git clone https://github.com/Clurtchio/clurtch.git`
+1. Clone your project repo: `https://github.com/Plateful/plateful-mobile.git`
 1. Navigate to your project directory and run the following commands to install your dependencies:
 
     ```
