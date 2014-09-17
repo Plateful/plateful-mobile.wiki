@@ -9,7 +9,7 @@ IMPORTANT: You will need to remember these items.
 1. Your virtual machine will be created, this can take a few minutes to complete.
 
 ##Configuring Your Virtual Machine
-1. Once your VM has been created login to it form the command line (these are the items you specified above - davegw@server4dave@cloudapp.net in our case):
+1. Once your VM has been created login to it form the command line (these are the items you specified above - davegw@server4dave@cloudapp.net in our case):<br>
 `ssh <username>@<vm_name>.cloudapp.net`
 1. You'll be prompted for the password you created above. Enter it and you'll have access to your VM.
 1. Follow [this guide](https://github.com/Homebrew/linuxbrew) to install homebrew on your VM. This package will also install some utilities like git on your VM. IMPORTANT: Make sure to navigate to the `.bashrc` and enter the specified lines (brew will not be a recognized command until you do this). You will need to reboot the VM once you've completed these steps: `sudo reboot`.
