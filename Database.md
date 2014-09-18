@@ -31,3 +31,12 @@ curl -X POST -d '{"layer":"geom","lat":"lat","lon":"lon"}' --header "Content-Typ
     ```
 curl -X POST -d '{"name":"geom","config" {"provider":"spatial","geometry_type":"point","lat":"lat","lon":"lon"}}' --header "Content-type:application/json" http://localhost:7474/db/data/index/node/
     ```
+
+### Restarting Database
+
+1. Log into neo4john@neo4john.cloudapp.net
+2. cd /var/lib/neo4j/bin
+3. Check if neo4j is running: sudo ./neo4j status
+4. If neo4j is not running: sudo ./neo4j start
+5. If there is another process: pkill [process #]
+6. If needed: sudo ./neo4j start
