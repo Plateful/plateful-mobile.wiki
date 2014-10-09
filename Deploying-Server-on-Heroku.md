@@ -1,5 +1,3 @@
-##Deploying Sever on Heroku
-
 Current server: http://platefulserver.herokuapp.com/
 
 ####Creating the Server on Heroku
