@@ -1,7 +1,7 @@
-The plateful mobile site is deployed from a separate repository:
+The plateful mobile site is deployed from a separate repository:<br>
 https://github.com/Plateful/plateful-client
 
-The mobile site is deployed on heroku:
+The mobile site is deployed on heroku:<br>
 http://platefulclient.herokuapp.com/
 
 ###Accessing Plateful-Client
