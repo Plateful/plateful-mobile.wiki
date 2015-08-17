@@ -726,7 +726,7 @@ Many of my styles have been from the many pair programming sessions [Ward Bell](
     ### recommended ###
     (->
 
-      function myCalendarRange () {
+      myCalendarRange = ()->
 
           link = (scope, element, attrs)->
             # ... #
