@@ -341,13 +341,14 @@ Many of my styles have been from the many pair programming sessions [Ward Bell](
 
     *NOTE*: The javascript version of this style guide uses hoisted functions. CoffeeScript does not provide the ability do use function declarations (hoisted functions).
 
-  ```javascript
-  // function declaration
-  function someFunction() { }; 
-  /* vs */
-  var someFunction = function() { };
-  ```
- Defining the functions below the bindable members (the functions will be hoisted) moves the implementation details down, keeps the bindable members up top, and makes it easier to read.
+    ```javascript
+    // function declaration
+    function someFunction() { }; 
+    /* vs */
+    var someFunction = function() { };
+    ```
+
+    Defining the functions below the bindable members (the functions will be hoisted) moves the implementation details down, keeps the bindable members up top, and makes it easier to read.
 
     *Considering*: CoffeeScript doesn't provide hoisted functions we have to wrap any bindable variables in a function. After the machine reads the entire controller, we call the function. In this example I used a function named "init".
 
@@ -416,7 +417,6 @@ Many of my styles have been from the many pair programming sessions [Ward Bell](
     *Why?*: Removes dependencies and hides implementation details from the controller.
 
     ```coffeescript
-
     ### avoid ###
     (->
       Order = ( $http, $q )->
@@ -465,8 +465,7 @@ Many of my styles have been from the many pair programming sessions [Ward Bell](
 
     *Why?*: Pairing the controller in the route allows different routes to invoke different pairs of controllers and views. When controllers are assigned in the view using [`ng-controller`](https://docs.angularjs.org/api/ng/directive/ngController), that view is always associated with the same controller.
 
-   ```coffeescript
-
+    ```coffeescript
     ### avoid - when using with a route and dynamic pairing is desired ###
 
     # route-config.js
@@ -481,7 +480,6 @@ Many of my styles have been from the many pair programming sessions [Ward Bell](
         .module('app')
         .config(config)
     )()
-
     ```
 
     ```html
@@ -1030,35 +1028,34 @@ Many of my styles have been from the many pair programming sessions [Ward Bell](
 
       *Why?*: Provides a consistent manner in which to customize how exceptions are handled for development-time or run-time.
 
-	```coffeescript
+    ```coffeescript
+    (->
 
-  (->
-
-    exceptionConfig = ($provide)->
-        $provide.decorator
-            '$exceptionHandler', ['$delegate', '$log', extendExceptionHandler]
-
-
-    extendExceptionHandler = ($delegate, $log)->
-        return (exception, cause)->
-            $delegate(exception, cause)
-            errorData =
-              exception: exception,
-              cause: cause
-
-            msg = 'ERROR PREFIX' + exception.message
-            $log.error(msg, errorData)
-
-            # Log during dev with http://toastrjs.com
-            # or any other technique you prefer
-            toastr.error(msg)
+        exceptionConfig = ($provide)->
+            $provide.decorator
+                '$exceptionHandler', ['$delegate', '$log', extendExceptionHandler]
 
 
-    angular
-        .module('app.exception')
-        .config(['$provide', exceptionConfig])
-  )()
-	```
+        extendExceptionHandler = ($delegate, $log)->
+            return (exception, cause)->
+                $delegate(exception, cause)
+                errorData =
+                  exception: exception,
+                  cause: cause
+
+                msg = 'ERROR PREFIX' + exception.message
+                $log.error(msg, errorData)
+
+                # Log during dev with http://toastrjs.com
+                # or any other technique you prefer
+                toastr.error(msg)
+
+
+        angular
+            .module('app.exception')
+            .config(['$provide', exceptionConfig])
+    )()
+    ```
 
 **[Back to top](#table-of-contents)**
 
